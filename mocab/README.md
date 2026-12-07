@@ -17,3 +17,18 @@ Core IDs retain their leading zeroes. The robustness source group numbers and A/
 The robustness reference file maps each variant to a core item. Group 14 and group 17 use adapted criteria to match the intended rating sense and the question about adult usage, respectively. The context table supplied the paired inputs, and this bundle adds a drafted sense for each. Every reference is marked `unverified` with an empty `reference_sources` array. The conversation is the transcription source. Core IDs 161–180 need dated usage checks, and 181–186 need attestation checks.
 
 The 280 input rows include intentional overlap across splits. Report results by split.
+
+## Reproduce the evaluation
+
+From a clone with Python 3.11, run `python -m pip install -e ".[inference]"` with a compatible llama-cpp-python build. Put the three Q4_K_M GGUF weights in `models/` and run the models sequentially.
+
+```sh
+python -m evaluation.mocab qwen3-1.7b --output results/local-mocab
+python -m evaluation.mocab llama-3.2-3b --output results/local-mocab
+python -m evaluation.mocab qwen3-8b --output results/local-mocab
+python -m evaluation.review --output results/mocab/review.html
+```
+
+The review command uses the committed results in `results/mocab/`. The runner records raw responses, timing, and settings. Use a fresh output directory if you change the settings.
+
+To run the app's regression tests without model weights, install `.[test]` and run `python -m pytest`.
