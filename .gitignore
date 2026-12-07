@@ -36,3 +36,4 @@ dist/
 *.gguf.part
 *.sqlite3
 *.sqlite3-*
+Final_project_instruction.pdf
