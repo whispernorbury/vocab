@@ -1,0 +1,19 @@
+{
+  "model_load_seconds": 0.3990212909411639,
+  "splits": {
+    "mocab_200": {
+      "completed": 200,
+      "elapsed_seconds": 2515.543556208024
+    },
+    "robustness_60": {
+      "completed": 60,
+      "elapsed_seconds": 753.4483147920109
+    },
+    "context_20": {
+      "completed": 20,
+      "elapsed_seconds": 221.99658295791596
+    }
+  },
+  "warmup_seconds": 9.780211499892175,
+  "process_peak_rss_bytes": 5391728640
+}

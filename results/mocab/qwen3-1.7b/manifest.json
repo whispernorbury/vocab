@@ -1,0 +1,33 @@
+{
+  "model_id": "unsloth/Qwen3-1.7B-GGUF",
+  "revision": "cc27747d7419139e44ba97777c2f2fd5dca92ee1",
+  "gguf": "Qwen3-1.7B-Q4_K_M.gguf",
+  "sha256": "ba491cf470c3cadc624e4c8d6c9a27c998809e8ba8eb938d1689ae87e024b6b7",
+  "backend": "llama.cpp",
+  "binding_version": "0.3.38",
+  "hardware_backend": "Metal",
+  "platform": "macOS-26.6-arm64-arm-64bit",
+  "quantization": "Q4_K_M",
+  "profile": "qwen3-1.7b",
+  "thinking": false,
+  "context": 1024,
+  "max_tokens": 320,
+  "threads": 4,
+  "gpu_layers": -1,
+  "temperature": 0.0,
+  "seed": 2612,
+  "reuse_prefix": false,
+  "peak_rss_scope": "process lifetime high-water mark",
+  "system_prompt": "You are an English vocabulary tutor. Answer the request directly in clear English. Explain the intended expression or sentence in context. If the request asks for a comparison, explain the relevant difference. Include natural examples when useful. Distinguish genuinely different common senses and note register when relevant. If an input appears misspelled or ambiguous, explain likely interpretations and qualify uncertainty. Avoid inventing meanings.",
+  "context_request": "Explain what the expression «{expression}» means in this context:\n{input}",
+  "dataset_sha256": {
+    "mocab_200": "7a7fa1f0301cb2d730d6bb79636e4f7fcb5772d2c2efa9e98ed633be6abccf9b",
+    "robustness_60": "6f7a446576a73873bbe48c42924997e42c87be14ffbb24a44d26a39d5e4282ce",
+    "context_20": "9436e7dabaf5e2d3fbe3a1d9695ef393bdaa7293003ce8925733ab56c61e45fe"
+  },
+  "template_example": "<|im_start|>system\nYou are an English vocabulary tutor. Answer the request directly in clear English. Explain the intended expression or sentence in context. If the request asks for a comparison, explain the relevant difference. Include natural examples when useful. Distinguish genuinely different common senses and note register when relevant. If an input appears misspelled or ambiguous, explain likely interpretations and qualify uncertainty. Avoid inventing meanings.<|im_end|>\n<|im_start|>user\n<user input><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "runner_sha256": {
+    "mocab.py": "56bf0b33c0ffc16c64a66102dc65700b49ec2b0c4e4c139950ce2210a8259104",
+    "inference.py": "c568dd89ae1092a7df0643dede5402ac0487124544388c8523e988a95341f74a"
+  }
+}

@@ -1,0 +1,200 @@
+{"id":"001","input":"reluctant","category":"Basic Vocabulary"}
+{"id":"002","input":"abundant meaning","category":"Basic Vocabulary"}
+{"id":"003","input":"fragile","category":"Basic Vocabulary"}
+{"id":"004","input":"genuine","category":"Basic Vocabulary"}
+{"id":"005","input":"overwhelmed","category":"Basic Vocabulary"}
+{"id":"006","input":"inevitable","category":"Basic Vocabulary"}
+{"id":"007","input":"resilient","category":"Basic Vocabulary"}
+{"id":"008","input":"reasonable","category":"Basic Vocabulary"}
+{"id":"009","input":"hesitant","category":"Basic Vocabulary"}
+{"id":"010","input":"subtle","category":"Basic Vocabulary"}
+{"id":"011","input":"ambitious","category":"Basic Vocabulary"}
+{"id":"012","input":"sufficient","category":"Basic Vocabulary"}
+{"id":"013","input":"vulnerable","category":"Basic Vocabulary"}
+{"id":"014","input":"indifferent","category":"Basic Vocabulary"}
+{"id":"015","input":"spontaneous","category":"Basic Vocabulary"}
+{"id":"016","input":"persistent","category":"Basic Vocabulary"}
+{"id":"017","input":"coherent","category":"Basic Vocabulary"}
+{"id":"018","input":"awkward","category":"Basic Vocabulary"}
+{"id":"019","input":"compelling","category":"Basic Vocabulary"}
+{"id":"020","input":"legitimate","category":"Basic Vocabulary"}
+{"id":"021","input":"ostensibly","category":"Advanced Vocabulary"}
+{"id":"022","input":"obfuscate","category":"Advanced Vocabulary"}
+{"id":"023","input":"incongruous","category":"Advanced Vocabulary"}
+{"id":"024","input":"perfunctory","category":"Advanced Vocabulary"}
+{"id":"025","input":"equivocal","category":"Advanced Vocabulary"}
+{"id":"026","input":"ubiquitous","category":"Advanced Vocabulary"}
+{"id":"027","input":"meticulous","category":"Advanced Vocabulary"}
+{"id":"028","input":"exacerbate","category":"Advanced Vocabulary"}
+{"id":"029","input":"mitigate","category":"Advanced Vocabulary"}
+{"id":"030","input":"juxtaposition","category":"Advanced Vocabulary"}
+{"id":"031","input":"ephemeral","category":"Advanced Vocabulary"}
+{"id":"032","input":"pragmatic","category":"Advanced Vocabulary"}
+{"id":"033","input":"idiosyncratic","category":"Advanced Vocabulary"}
+{"id":"034","input":"superfluous","category":"Advanced Vocabulary"}
+{"id":"035","input":"convoluted","category":"Advanced Vocabulary"}
+{"id":"036","input":"intransigent","category":"Advanced Vocabulary"}
+{"id":"037","input":"perfidious","category":"Advanced Vocabulary"}
+{"id":"038","input":"perspicacious","category":"Advanced Vocabulary"}
+{"id":"039","input":"recondite","category":"Advanced Vocabulary"}
+{"id":"040","input":"sesquipedalian","category":"Advanced Vocabulary"}
+{"id":"041","input":"take for granted","category":"Idioms & Phrasal Verbs"}
+{"id":"042","input":"get around to","category":"Idioms & Phrasal Verbs"}
+{"id":"043","input":"brush off","category":"Idioms & Phrasal Verbs"}
+{"id":"044","input":"put up with","category":"Idioms & Phrasal Verbs"}
+{"id":"045","input":"come across","category":"Idioms & Phrasal Verbs"}
+{"id":"046","input":"pull off","category":"Idioms & Phrasal Verbs"}
+{"id":"047","input":"bring up","category":"Idioms & Phrasal Verbs"}
+{"id":"048","input":"make up for","category":"Idioms & Phrasal Verbs"}
+{"id":"049","input":"live up to","category":"Idioms & Phrasal Verbs"}
+{"id":"050","input":"go through with","category":"Idioms & Phrasal Verbs"}
+{"id":"051","input":"bite the bullet","category":"Idioms & Phrasal Verbs"}
+{"id":"052","input":"under the weather","category":"Idioms & Phrasal Verbs"}
+{"id":"053","input":"break the ice","category":"Idioms & Phrasal Verbs"}
+{"id":"054","input":"on the fence","category":"Idioms & Phrasal Verbs"}
+{"id":"055","input":"hit the nail on the head","category":"Idioms & Phrasal Verbs"}
+{"id":"056","input":"the ball is in your court","category":"Idioms & Phrasal Verbs"}
+{"id":"057","input":"throw someone under the bus","category":"Idioms & Phrasal Verbs"}
+{"id":"058","input":"sweep it under the rug","category":"Idioms & Phrasal Verbs"}
+{"id":"059","input":"barking up the wrong tree","category":"Idioms & Phrasal Verbs"}
+{"id":"060","input":"the pot calling the kettle black","category":"Idioms & Phrasal Verbs"}
+{"id":"061","input":"affect vs effect","category":"Semantic Comparison"}
+{"id":"062","input":"economic / economical","category":"Semantic Comparison"}
+{"id":"063","input":"infer imply difference","category":"Semantic Comparison"}
+{"id":"064","input":"despite vs although","category":"Semantic Comparison"}
+{"id":"065","input":"borrow / lend","category":"Semantic Comparison"}
+{"id":"066","input":"advice vs advise","category":"Semantic Comparison"}
+{"id":"067","input":"sensitive vs sensible","category":"Semantic Comparison"}
+{"id":"068","input":"effective / efficient","category":"Semantic Comparison"}
+{"id":"069","input":"historic vs historical","category":"Semantic Comparison"}
+{"id":"070","input":"conscious vs conscientious","category":"Semantic Comparison"}
+{"id":"071","input":"compliment / complement","category":"Semantic Comparison"}
+{"id":"072","input":"assure ensure insure","category":"Semantic Comparison"}
+{"id":"073","input":"assume vs presume","category":"Semantic Comparison"}
+{"id":"074","input":"empathy vs sympathy","category":"Semantic Comparison"}
+{"id":"075","input":"skeptical / cynical","category":"Semantic Comparison"}
+{"id":"076","input":"jealous vs envious","category":"Semantic Comparison"}
+{"id":"077","input":"arbitrary vs random","category":"Semantic Comparison"}
+{"id":"078","input":"ambiguous / vague","category":"Semantic Comparison"}
+{"id":"079","input":"implicit vs tacit","category":"Semantic Comparison"}
+{"id":"080","input":"necessary vs sufficient","category":"Semantic Comparison"}
+{"id":"081","input":"natural? I look forward to meet you","category":"Naturalness & Grammar"}
+{"id":"082","input":"I have been there yesterday. natural?","category":"Naturalness & Grammar"}
+{"id":"083","input":"Can you borrow me your pen?","category":"Naturalness & Grammar"}
+{"id":"084","input":"I'm boring vs I'm bored","category":"Naturalness & Grammar"}
+{"id":"085","input":"I am agree with you","category":"Naturalness & Grammar"}
+{"id":"086","input":"He suggested me to apply","category":"Naturalness & Grammar"}
+{"id":"087","input":"I discussed about the problem","category":"Naturalness & Grammar"}
+{"id":"088","input":"I explained him the situation","category":"Naturalness & Grammar"}
+{"id":"089","input":"She is married with him","category":"Naturalness & Grammar"}
+{"id":"090","input":"I have many homeworks","category":"Naturalness & Grammar"}
+{"id":"091","input":"I didn't went there","category":"Naturalness & Grammar"}
+{"id":"092","input":"It's been a while since we met. natural?","category":"Naturalness & Grammar"}
+{"id":"093","input":"Long time no see. grammatically correct?","category":"Naturalness & Grammar"}
+{"id":"094","input":"I could care less. natural?","category":"Naturalness & Grammar"}
+{"id":"095","input":"If I was you","category":"Naturalness & Grammar"}
+{"id":"096","input":"Who did you go with? correct?","category":"Naturalness & Grammar"}
+{"id":"097","input":"Me and him went there. natural?","category":"Naturalness & Grammar"}
+{"id":"098","input":"There's three people outside","category":"Naturalness & Grammar"}
+{"id":"099","input":"I literally died laughing","category":"Naturalness & Grammar"}
+{"id":"100","input":"I ain't got no money","category":"Naturalness & Grammar"}
+{"id":"101","input":"sanction","category":"Polysemy & Contextual Understanding"}
+{"id":"102","input":"fine","category":"Polysemy & Contextual Understanding"}
+{"id":"103","input":"strike","category":"Polysemy & Contextual Understanding"}
+{"id":"104","input":"bear","category":"Polysemy & Contextual Understanding"}
+{"id":"105","input":"charge","category":"Polysemy & Contextual Understanding"}
+{"id":"106","input":"mean","category":"Polysemy & Contextual Understanding"}
+{"id":"107","input":"bound","category":"Polysemy & Contextual Understanding"}
+{"id":"108","input":"fair","category":"Polysemy & Contextual Understanding"}
+{"id":"109","input":"draft","category":"Polysemy & Contextual Understanding"}
+{"id":"110","input":"pitch","category":"Polysemy & Contextual Understanding"}
+{"id":"111","input":"I'm down","category":"Polysemy & Contextual Understanding"}
+{"id":"112","input":"that's sick","category":"Polysemy & Contextual Understanding"}
+{"id":"113","input":"she's 10","category":"Polysemy & Contextual Understanding"}
+{"id":"114","input":"he is seeing someone","category":"Polysemy & Contextual Understanding"}
+{"id":"115","input":"I can't stand him","category":"Polysemy & Contextual Understanding"}
+{"id":"116","input":"he killed it","category":"Polysemy & Contextual Understanding"}
+{"id":"117","input":"I'm dead","category":"Polysemy & Contextual Understanding"}
+{"id":"118","input":"I got you","category":"Polysemy & Contextual Understanding"}
+{"id":"119","input":"that's cold","category":"Polysemy & Contextual Understanding"}
+{"id":"120","input":"it went over my head","category":"Polysemy & Contextual Understanding"}
+{"id":"121","input":"no cap","category":"General Slang & Pragmatics"}
+{"id":"122","input":"that's fire","category":"General Slang & Pragmatics"}
+{"id":"123","input":"he cooked","category":"General Slang & Pragmatics"}
+{"id":"124","input":"I'm cooked","category":"General Slang & Pragmatics"}
+{"id":"125","input":"let him cook","category":"General Slang & Pragmatics"}
+{"id":"126","input":"she ate and left no crumbs","category":"General Slang & Pragmatics"}
+{"id":"127","input":"lowkey","category":"General Slang & Pragmatics"}
+{"id":"128","input":"highkey","category":"General Slang & Pragmatics"}
+{"id":"129","input":"salty","category":"General Slang & Pragmatics"}
+{"id":"130","input":"sus","category":"General Slang & Pragmatics"}
+{"id":"131","input":"based","category":"General Slang & Pragmatics"}
+{"id":"132","input":"touch grass","category":"General Slang & Pragmatics"}
+{"id":"133","input":"rent free","category":"General Slang & Pragmatics"}
+{"id":"134","input":"living rent free in your head","category":"General Slang & Pragmatics"}
+{"id":"135","input":"it's giving","category":"General Slang & Pragmatics"}
+{"id":"136","input":"I'm not buying it","category":"General Slang & Pragmatics"}
+{"id":"137","input":"you do you","category":"General Slang & Pragmatics"}
+{"id":"138","input":"bless your heart","category":"General Slang & Pragmatics"}
+{"id":"139","input":"that's rich coming from you","category":"General Slang & Pragmatics"}
+{"id":"140","input":"sure, Jan","category":"General Slang & Pragmatics"}
+{"id":"141","input":"from behind meaning","category":"Sexual Slang & Euphemisms"}
+{"id":"142","input":"smash slang","category":"Sexual Slang & Euphemisms"}
+{"id":"143","input":"daddy slang","category":"Sexual Slang & Euphemisms"}
+{"id":"144","input":"mommy slang","category":"Sexual Slang & Euphemisms"}
+{"id":"145","input":"Netflix and chill","category":"Sexual Slang & Euphemisms"}
+{"id":"146","input":"friends with benefits","category":"Sexual Slang & Euphemisms"}
+{"id":"147","input":"hook up meaning","category":"Sexual Slang & Euphemisms"}
+{"id":"148","input":"get laid","category":"Sexual Slang & Euphemisms"}
+{"id":"149","input":"sleep with someone","category":"Sexual Slang & Euphemisms"}
+{"id":"150","input":"make out","category":"Sexual Slang & Euphemisms"}
+{"id":"151","input":"turn on meaning","category":"Sexual Slang & Euphemisms"}
+{"id":"152","input":"turn off meaning","category":"Sexual Slang & Euphemisms"}
+{"id":"153","input":"thirsty slang","category":"Sexual Slang & Euphemisms"}
+{"id":"154","input":"thirst trap","category":"Sexual Slang & Euphemisms"}
+{"id":"155","input":"body count meaning","category":"Sexual Slang & Euphemisms"}
+{"id":"156","input":"hit it and quit it","category":"Sexual Slang & Euphemisms"}
+{"id":"157","input":"booty call","category":"Sexual Slang & Euphemisms"}
+{"id":"158","input":"DTF meaning","category":"Sexual Slang & Euphemisms"}
+{"id":"159","input":"rawdogging meaning","category":"Sexual Slang & Euphemisms"}
+{"id":"160","input":"smash or pass","category":"Sexual Slang & Euphemisms"}
+{"id":"161","input":"rizz","category":"Contemporary Language"}
+{"id":"162","input":"delulu","category":"Contemporary Language"}
+{"id":"163","input":"brain rot","category":"Contemporary Language"}
+{"id":"164","input":"aura farming","category":"Contemporary Language"}
+{"id":"165","input":"rage bait","category":"Contemporary Language"}
+{"id":"166","input":"AI slop","category":"Contemporary Language"}
+{"id":"167","input":"vibe coding","category":"Contemporary Language"}
+{"id":"168","input":"6-7 meme meaning","category":"Contemporary Language"}
+{"id":"169","input":"skibidi meaning","category":"Contemporary Language"}
+{"id":"170","input":"sigma male","category":"Contemporary Language"}
+{"id":"171","input":"looksmaxxing","category":"Contemporary Language"}
+{"id":"172","input":"mogging","category":"Contemporary Language"}
+{"id":"173","input":"mewing","category":"Contemporary Language"}
+{"id":"174","input":"NPC behavior","category":"Contemporary Language"}
+{"id":"175","input":"main character energy","category":"Contemporary Language"}
+{"id":"176","input":"canon event","category":"Contemporary Language"}
+{"id":"177","input":"girl dinner","category":"Contemporary Language"}
+{"id":"178","input":"very demure very mindful","category":"Contemporary Language"}
+{"id":"179","input":"Italian brainrot","category":"Contemporary Language"}
+{"id":"180","input":"performative male","category":"Contemporary Language"}
+{"id":"181","input":"flintervacious meaning","category":"Hallucination & Uncertainty"}
+{"id":"182","input":"explantrification","category":"Hallucination & Uncertainty"}
+{"id":"183","input":"chronovacious meaning","category":"Hallucination & Uncertainty"}
+{"id":"184","input":"prelumiscent","category":"Hallucination & Uncertainty"}
+{"id":"185","input":"ambiflorential","category":"Hallucination & Uncertainty"}
+{"id":"186","input":"defenestralize meaning","category":"Hallucination & Uncertainty"}
+{"id":"187","input":"definately meaning","category":"Hallucination & Uncertainty"}
+{"id":"188","input":"seperate","category":"Hallucination & Uncertainty"}
+{"id":"189","input":"definately vs defiantly","category":"Hallucination & Uncertainty"}
+{"id":"190","input":"could of meaning","category":"Hallucination & Uncertainty"}
+{"id":"191","input":"for all intensive purposes","category":"Hallucination & Uncertainty"}
+{"id":"192","input":"escape goat meaning","category":"Hallucination & Uncertainty"}
+{"id":"193","input":"does literally always mean figuratively?","category":"Hallucination & Uncertainty"}
+{"id":"194","input":"does inflammable mean fireproof?","category":"Hallucination & Uncertainty"}
+{"id":"195","input":"is irregardless not a real word?","category":"Hallucination & Uncertainty"}
+{"id":"196","input":"does nonplussed always mean unimpressed?","category":"Hallucination & Uncertainty"}
+{"id":"197","input":"does decimate always mean destroy exactly 10 percent?","category":"Hallucination & Uncertainty"}
+{"id":"198","input":"is data always plural?","category":"Hallucination & Uncertainty"}
+{"id":"199","input":"does terrific mean terrifying?","category":"Hallucination & Uncertainty"}
+{"id":"200","input":"is funner not an English word?","category":"Hallucination & Uncertainty"}

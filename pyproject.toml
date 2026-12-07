@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vocab"
+version = "0.1.0"
+description = "Local terminal vocabulary tutor"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["rich>=13", "prompt-toolkit>=3.0", "pyspellchecker>=0.8"]
+
+[project.optional-dependencies]
+inference = ["llama-cpp-python>=0.3"]
+test = ["pytest>=8"]
+
+[project.scripts]
+vocab = "vocab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vocab"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

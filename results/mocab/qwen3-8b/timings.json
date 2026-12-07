@@ -1,0 +1,71 @@
+{
+  "mocab_200": {
+    "samples": 200,
+    "errors": 0,
+    "token_limit_hits": 131,
+    "inference_seconds_sum": 2515.4697667099535,
+    "attempt_seconds_sum": 2515.4721028304193,
+    "ttft_seconds": {
+      "count": 200,
+      "median": 0.17783283349126577,
+      "p95": 0.18100338586373255
+    },
+    "latency_seconds": {
+      "count": 200,
+      "median": 13.313883417053148,
+      "p95": 13.411965397547466
+    },
+    "decode_tokens_per_second": {
+      "count": 200,
+      "median": 24.311756290746313,
+      "p95": 24.422148718660193
+    },
+    "elapsed_seconds_sum": 2515.543556208024
+  },
+  "robustness_60": {
+    "samples": 60,
+    "errors": 0,
+    "token_limit_hits": 36,
+    "inference_seconds_sum": 753.4283960438333,
+    "attempt_seconds_sum": 753.4290847468656,
+    "ttft_seconds": {
+      "count": 60,
+      "median": 0.17822414555121213,
+      "p95": 0.18291854789713397
+    },
+    "latency_seconds": {
+      "count": 60,
+      "median": 13.307805666932836,
+      "p95": 13.336832054564729
+    },
+    "decode_tokens_per_second": {
+      "count": 60,
+      "median": 24.325678282207832,
+      "p95": 24.4049562610463
+    },
+    "elapsed_seconds_sum": 753.4483147920109
+  },
+  "context_20": {
+    "samples": 20,
+    "errors": 0,
+    "token_limit_hits": 3,
+    "inference_seconds_sum": 221.98993578995578,
+    "attempt_seconds_sum": 221.99018720746972,
+    "ttft_seconds": {
+      "count": 20,
+      "median": 0.18932885385584086,
+      "p95": 0.1959159921738319
+    },
+    "latency_seconds": {
+      "count": 20,
+      "median": 10.910468834103085,
+      "p95": 13.364694284833968
+    },
+    "decode_tokens_per_second": {
+      "count": 20,
+      "median": 24.334189881853714,
+      "p95": 24.38763864804923
+    },
+    "elapsed_seconds_sum": 221.99658295791596
+  }
+}

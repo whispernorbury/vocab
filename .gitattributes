@@ -1,0 +1,5 @@
+# Keep source snapshots used by install.sh focused on the application.
+/tests export-ignore
+/evaluation export-ignore
+/mocab export-ignore
+/results export-ignore
