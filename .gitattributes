@@ -1,4 +1,5 @@
 # Keep source snapshots used by install.sh focused on the application.
+/.github export-ignore
 /tests export-ignore
 /evaluation export-ignore
 /mocab export-ignore

@@ -89,6 +89,9 @@ The earlier pilot measurements used different protocols. The final results live 
 
 ## Evaluation artifacts
 
+The interactive [mocab response review](https://whispernorbury.github.io/vocab/)
+is generated from the saved responses and verdicts on GitHub Pages.
+
 - `mocab/` contains inputs, references, and the evaluation rubric.
 - `results/mocab/` contains the complete timing rerun,
   raw JSONL, model manifests, and the comparison with the original run.
