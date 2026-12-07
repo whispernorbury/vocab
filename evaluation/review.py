@@ -156,9 +156,11 @@ a { color: #215787; }
                                  vertical-align: top; text-align: left; overflow-wrap: anywhere; }
 .comparison thead { background: #edf1f5; }
 .comparison td { position: relative; }
+.comparison .response-cell { cursor: pointer; }
 .response-toggle { background: none; border: 0; padding: 0; color: inherit; font: inherit;
                    cursor: pointer; text-align: left; }
 .response-preview { display: none; position: absolute; z-index: 5; top: 100%; right: 0;
+                    cursor: auto;
                     box-sizing: border-box; width: min(38rem, calc(100vw - 3rem));
                     max-height: min(65vh, 32rem); overflow: auto; background: white;
                     padding: 16px 20px; border: 1px solid #aab7c4; border-radius: 8px;
@@ -259,7 +261,7 @@ def comparison_page(data, run, edition):
     sections = [
         "<h1>mocab Response Comparison</h1>",
         f'<p>{escape(edition)} · {len(data["rows"])} prompts per model</p>',
-        "<p>Click a verdict to open the full response. Click it again to close.</p>",
+        "<p>Click a verdict cell to open the full response. Click outside the response to close it.</p>",
     ]
     for split, label in SPLITS.items():
         section_id = SECTION_IDS[split]
@@ -311,21 +313,22 @@ def comparison_page(data, run, edition):
                             f'<div id="{preview_id}" class="response-preview" tabindex="0">'
                             f'{formatted_response(output)}{explanation}</div>'
                         )
-                    sections.append(f'<td class="{verdict}">{content}</td>')
+                    cell_class = f"{verdict} response-cell" if response else verdict
+                    sections.append(f'<td class="{cell_class}">{content}</td>')
                 sections.append("</tr>")
             sections.append("</tbody></table></div>")
     sections.append("""<script>
-for (const button of document.querySelectorAll('.response-toggle')) {
-  button.addEventListener('click', () => {
-    const open = button.getAttribute('aria-expanded') === 'true';
-    document.querySelectorAll('.response-toggle[aria-expanded="true"]').forEach(
-      other => other.setAttribute('aria-expanded', 'false'));
-    button.setAttribute('aria-expanded', String(!open));
-  });
-}
+const openResponse = '.response-toggle[aria-expanded="true"]';
+document.addEventListener('click', event => {
+  if (event.target.closest('.response-preview')) return;
+  const previous = document.querySelector(openResponse);
+  const next = event.target.closest('.response-cell')?.querySelector('.response-toggle');
+  previous?.setAttribute('aria-expanded', 'false');
+  if (next && next !== previous) next.setAttribute('aria-expanded', 'true');
+});
 document.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;
-  const button = document.querySelector('.response-toggle[aria-expanded="true"]');
+  const button = document.querySelector(openResponse);
   if (!button) return;
   button.setAttribute('aria-expanded', 'false');
   if (button.nextElementSibling.contains(event.target)) button.focus();
