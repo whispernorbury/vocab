@@ -14,4 +14,4 @@ Run `vocab` from any directory. Inside the app, use `/model` to download or swit
 
 ## Evaluation
 
-[Interactive response review](https://whispernorbury.github.io/vocab/) · [mocab dataset and reproduction steps](mocab/README.md) · [Results](results/mocab/)
+[Report (PDF)](paper/vocab-mocab.pdf) · [Interactive response review](https://whispernorbury.github.io/vocab/) · [mocab dataset and reproduction steps](mocab/README.md) · [Results](results/mocab/)

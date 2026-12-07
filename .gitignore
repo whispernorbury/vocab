@@ -6,7 +6,8 @@ __pycache__/
 .env.*
 /AGENTS.md
 /PROJECT_SPEC.md
-/paper/
+/paper/*
+!/paper/vocab-mocab.pdf
 *.mp4
 *.mov
 *.webm
