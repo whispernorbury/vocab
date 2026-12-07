@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Pass OWNER/REPO when piping this script from GitHub.
+# Use the checkout when run locally and the public repository when piped.
 repo=${1:-${VOCAB_GITHUB_REPO:-}}
 ref=${VOCAB_INSTALL_REF:-main}
 python=${VOCAB_PYTHON:-python3}
@@ -18,18 +18,16 @@ add_bin_path() {
     fi
 }
 
-if [[ -n "$repo" ]]; then
+if [[ -z "$repo" && -n "${BASH_SOURCE[0]:-}" && -f "$(dirname "${BASH_SOURCE[0]}")/pyproject.toml" ]]; then
+    source_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+    requirement="$source_dir[inference]"
+else
+    repo=${repo:-whispernorbury/vocab}
     if [[ ! "$repo" =~ ^[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+$ || ! "$ref" =~ ^[a-zA-Z0-9_.-]+$ ]]; then
         printf '%s\n' 'Usage: bash install.sh OWNER/REPO' >&2
         exit 2
     fi
     requirement="vocab[inference] @ https://github.com/$repo/archive/$ref.tar.gz"
-elif [[ -n "${BASH_SOURCE[0]:-}" && -f "$(dirname "${BASH_SOURCE[0]}")/pyproject.toml" ]]; then
-    source_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
-    requirement="$source_dir[inference]"
-else
-    printf '%s\n' 'Pass the GitHub repository as OWNER/REPO to bash -s -- OWNER/REPO.' >&2
-    exit 2
 fi
 
 if ! "$python" -c 'import sys; raise SystemExit(sys.version_info < (3, 11))'; then
