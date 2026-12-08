@@ -77,4 +77,5 @@ case ":$PATH:" in
         esac
         ;;
 esac
-printf '%s\n' 'Run vocab, then open /model to download a model.'
+printf '%s\n' 'Close and reopen your terminal, then run vocab.'
+printf '%s\n' 'In vocab, use /model to download a model.'
